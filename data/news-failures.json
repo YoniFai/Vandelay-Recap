@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:56:26.044Z",
+  "generatedAt": "2026-12-21T21:20:41.610Z",
   "hoursBack": 48,
   "tickersRequested": 94,
   "fatal": null,
@@ -8,18 +8,18 @@
     {
       "label": "edgar:IWM",
       "error": "no CIK in SEC ticker map (foreign issuer or ETF)",
-      "at": "2026-12-19T00:56:14.760Z"
+      "at": "2026-12-21T21:20:29.192Z"
     },
     {
       "label": "edgar:QQQ",
       "error": "no CIK in SEC ticker map (foreign issuer or ETF)",
-      "at": "2026-12-19T00:56:20.137Z"
+      "at": "2026-12-21T21:20:34.914Z"
     },
     {
       "label": "wire:GlobeNewswire",
       "url": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
       "error": "HTTP 403",
-      "at": "2026-12-19T00:56:25.248Z"
+      "at": "2026-12-21T21:20:40.324Z"
     }
   ]
 }
