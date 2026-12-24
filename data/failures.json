@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T19:19:34.794Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:51:18.771Z",
   "tickersRequested": 94,
   "runSeconds": 282,
   "fatal": null,
@@ -8,52 +8,52 @@
     "api.nasdaq.com": {
       "circuitOpen": true,
       "reason": "timeout after 15s",
-      "openedAt": "2026-12-23T19:19:34.793Z"
+      "openedAt": "2026-12-24T01:51:18.769Z"
     }
   },
   "count": 7,
   "failures": [
     {
       "label": "earnings-calendar",
-      "url": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-23",
+      "url": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-24",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:15:41.179Z"
+      "at": "2026-12-24T01:47:25.153Z"
     },
     {
       "label": "shorts:AAPL",
       "url": "https://api.nasdaq.com/api/quote/AAPL/short-interest?assetclass=stocks",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:16:27.780Z"
+      "at": "2026-12-24T01:48:11.757Z"
     },
     {
       "label": "shorts:ACHR",
       "url": "https://api.nasdaq.com/api/quote/ACHR/short-interest?assetclass=stocks",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:17:14.533Z"
+      "at": "2026-12-24T01:48:58.510Z"
     },
     {
       "label": "shorts:ADBE",
       "url": "https://api.nasdaq.com/api/quote/ADBE/short-interest?assetclass=stocks",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:18:01.285Z"
+      "at": "2026-12-24T01:49:45.262Z"
     },
     {
       "label": "shorts:AMD",
       "url": "https://api.nasdaq.com/api/quote/AMD/short-interest?assetclass=stocks",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:18:48.039Z"
+      "at": "2026-12-24T01:50:32.016Z"
     },
     {
       "label": "host-down:api.nasdaq.com",
       "url": "api.nasdaq.com",
       "error": "6 consecutive failures (last: timeout after 15s) — remaining calls skipped",
-      "at": "2026-12-23T19:19:34.793Z"
+      "at": "2026-12-24T01:51:18.769Z"
     },
     {
       "label": "shorts:AMZN",
       "url": "https://api.nasdaq.com/api/quote/AMZN/short-interest?assetclass=stocks",
       "error": "timeout after 15s",
-      "at": "2026-12-23T19:19:34.793Z"
+      "at": "2026-12-24T01:51:18.769Z"
     }
   ]
 }
