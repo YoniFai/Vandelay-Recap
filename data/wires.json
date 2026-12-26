@@ -1,9 +1,18 @@
 {
-  "generatedAt": "2026-12-25T19:01:14.566Z",
+  "generatedAt": "2026-12-26T01:41:29.327Z",
   "hoursBack": 48,
   "tickersRequested": 94,
-  "count": 20,
+  "count": 40,
   "rows": [
+    {
+      "source": "PR Newswire",
+      "title": "ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer &amp; Check, LLP",
+      "publishedAt": "Fri, 25 Dec 2026 23:15:00 +0000",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-inc-now-investors-have-opportunity-to-lead-securities-fraud-class-action-lawsuit---kessler-topaz-meltzer--check-llp-302974366.html",
+      "tickersMentioned": [
+        "NOW"
+      ]
+    },
     {
       "source": "PR Newswire",
       "title": "Waterdrop Filter Partners with Ronald McDonald House® Southern California to Support Families of Children Receiving Medical Care",
@@ -140,10 +149,143 @@
       "tickersMentioned": []
     },
     {
-      "source": "PR Newswire",
-      "title": "The Commerce Group Supports CHiPs for Kids Toy Drive by CHP",
-      "publishedAt": "Thu, 24 Dec 2026 20:18:00 +0000",
-      "url": "https://www.prnewswire.com/news-releases/the-commerce-group-supports-chips-for-kids-toy-drive-by-chp-302974912.html",
+      "source": "GlobeNewswire",
+      "title": "Junshi Biosciences Announces Publication of Six-Year JUPITER-02 Follow-Up Results in the Journal of Clinical Oncology",
+      "publishedAt": "Fri, 25 Dec 2026 15:51 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Playtika Brings Marilyn Monroe to Its Slots Games in a Landmark Collaboration Celebrating Her 100th Birthday",
+      "publishedAt": "Fri, 25 Dec 2026 13:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427409/0/en/playtika-brings-marilyn-monroe-to-its-slots-games-in-a-landmark-collaboration-celebrating-her-100th-birthday.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Moody’s Affirms Freedom Holding Corp. Bank’s Rating",
+      "publishedAt": "Fri, 25 Dec 2026 11:49 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427405/0/en/moody-s-affirms-freedom-holding-corp-bank-s-rating.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Bekaert: Update on the Liquidity Agreement",
+      "publishedAt": "Fri, 25 Dec 2026 07:15 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427384/0/en/bekaert-update-on-the-liquidity-agreement.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Bekaert: Update over de Liquiditeitsovereenkomst",
+      "publishedAt": "Fri, 25 Dec 2026 07:15 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427384/0/nl/bekaert-update-over-de-liquiditeitsovereenkomst.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "LEPAS CARE Brings Tailored Services to Southeast Asia",
+      "publishedAt": "Fri, 25 Dec 2026 05:43 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427376/0/en/lepas-care-brings-tailored-services-to-southeast-asia.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Safety Is the Best Christmas Gift: LEPAS Protects Every Journey with Comprehensive Safety",
+      "publishedAt": "Fri, 25 Dec 2026 02:49 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427371/0/en/safety-is-the-best-christmas-gift-lepas-protects-every-journey-with-comprehensive-safety.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "GoodVision AI Plans a Network of Modular AI Factories at Sites With Existing Power Connections",
+      "publishedAt": "Fri, 25 Dec 2026 01:58 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427370/0/en/goodvision-ai-plans-a-network-of-modular-ai-factories-at-sites-with-existing-power-connections.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Carbon Streaming Announces Executive Changes and Provides Year End Update",
+      "publishedAt": "Thu, 24 Dec 2026 23:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427361/0/en/carbon-streaming-announces-executive-changes-and-provides-year-end-update.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Brookfield Real Assets Income Fund Inc. Declares Q1 2027 Distribution Schedule",
+      "publishedAt": "Thu, 24 Dec 2026 21:51 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Yueda Digital Holding Receives Nasdaq Notice Regarding Minimum Bid Price Requirement",
+      "publishedAt": "Thu, 24 Dec 2026 21:30 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427352/0/en/yueda-digital-holding-receives-nasdaq-notice-regarding-minimum-bid-price-requirement.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Greenridge Exploration Closes Flow-Through Financing",
+      "publishedAt": "Thu, 24 Dec 2026 21:05 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427350/0/en/greenridge-exploration-closes-flow-through-financing.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Bowen Acquisition Corp Announces Shareholder Approval of Extension Amendment",
+      "publishedAt": "Thu, 24 Dec 2026 21:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427348/0/en/bowen-acquisition-corp-announces-shareholder-approval-of-extension-amendment.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "BayFirst Financial Corp. Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "publishedAt": "Thu, 24 Dec 2026 21:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427349/0/en/bayfirst-financial-corp-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Nayax Announces Preliminary Results of Notes Offering in Israel to Qualified Investors",
+      "publishedAt": "Thu, 24 Dec 2026 20:53 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427346/0/en/nayax-announces-preliminary-results-of-notes-offering-in-israel-to-qualified-investors.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+      "publishedAt": "Thu, 24 Dec 2026 19:22 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427340/6948/en/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-december-15-2026.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Mortgage Rates Average 7.21%",
+      "publishedAt": "Thu, 24 Dec 2026 17:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "SEGG Media Announces 1-for-6 Reverse Stock Split Effective December 29",
+      "publishedAt": "Thu, 24 Dec 2026 16:55 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427317/0/en/segg-media-announces-1-for-6-reverse-stock-split-effective-december-29.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+      "publishedAt": "Thu, 24 Dec 2026 16:12 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "GlobeNewswire",
+      "title": "Plesio announces the approval of its 2025 full-year and 2026 half-year financial statements",
+      "publishedAt": "Thu, 24 Dec 2026 16:00 GMT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427312/0/en/plesio-announces-the-approval-of-its-2025-full-year-and-2026-half-year-financial-statements.html",
       "tickersMentioned": []
     }
   ]
