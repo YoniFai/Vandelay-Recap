@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T20:27:51.230Z",
+  "generatedAt": "2026-12-30T02:12:57.803Z",
   "hoursBack": 48,
   "tickersRequested": 94,
-  "count": 251,
+  "count": 265,
   "rows": [
     {
       "ticker": "ACHR",
@@ -78,6 +78,18 @@
     },
     {
       "ticker": "BB",
+      "form": "144",
+      "title": "144",
+      "filedAt": "2026-12-29T21:09:39.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000195004726012703/xsl144X01/primary_doc.xml",
+      "accession": "0001950047-26-012703",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "BB",
       "form": "4",
       "title": "FORM 4",
       "filedAt": "2026-12-28T21:13:34.000Z",
@@ -110,6 +122,18 @@
       "items": null,
       "url": "https://www.sec.gov/Archives/edgar/data/1819989/000129958126000009/xslF345X06/wk-form4_1798498955.xml",
       "accession": "0001299581-26-000009",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "CRDO",
+      "form": "4",
+      "title": "FORM 4",
+      "filedAt": "2026-12-30T00:17:53.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-29",
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026081452/xslF345X06/wk-form4_1798589869.xml",
+      "accession": "0001628280-26-081452",
       "stampBasis": "acceptance timestamp"
     },
     {
@@ -162,6 +186,18 @@
     },
     {
       "ticker": "DDOG",
+      "form": "4",
+      "title": "FORM 4",
+      "filedAt": "2026-12-29T21:41:24.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-28",
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000178398426000004/xslF345X06/wk-form4_1798580481.xml",
+      "accession": "0001783984-26-000004",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "DDOG",
       "form": "144",
       "title": "144",
       "filedAt": "2026-12-28T21:28:31.000Z",
@@ -206,6 +242,90 @@
       "items": "3.02",
       "url": "https://www.sec.gov/Archives/edgar/data/2007825/000162828026081325/infq-20261219.htm",
       "accession": "0001628280-26-081325",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRELIMINARY PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T22:22:28.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133626/ea0316881-01_424b2.htm",
+      "accession": "0001213900-26-133626",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRELIMINARY PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T22:14:18.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133620/ea0316892-01_424b2.htm",
+      "accession": "0001213900-26-133620",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRELIMINARY PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T21:52:34.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133608/ea0316911-01_424b2.htm",
+      "accession": "0001213900-26-133608",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRELIMINARY PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T21:44:00.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426040642/form424b2.htm",
+      "accession": "0001918704-26-040642",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T20:52:12.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133547/ea0316864-01_424b2.htm",
+      "accession": "0001213900-26-133547",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T20:33:00.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133530/ea0316688-01_424b2.htm",
+      "accession": "0001213900-26-133530",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "JPM",
+      "form": "424B2",
+      "title": "PRICING SUPPLEMENT",
+      "filedAt": "2026-12-29T20:28:45.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026133527/ea0316687-01_424b2.htm",
+      "accession": "0001213900-26-133527",
       "stampBasis": "acceptance timestamp"
     },
     {
@@ -2777,6 +2897,18 @@
       "stampBasis": "acceptance timestamp"
     },
     {
+      "ticker": "MU",
+      "form": "144",
+      "title": "144",
+      "filedAt": "2026-12-29T20:54:56.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/xsl144X01/primary_doc.xml",
+      "accession": "0001959173-26-009007",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
       "ticker": "NBIS",
       "form": "144",
       "title": "144",
@@ -2909,6 +3041,30 @@
       "stampBasis": "acceptance timestamp"
     },
     {
+      "ticker": "PANW",
+      "form": "4",
+      "title": "4",
+      "filedAt": "2026-12-29T21:30:24.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-23",
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226058601/xslF345X06/ownership.xml",
+      "accession": "0001493152-26-058601",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "PANW",
+      "form": "4",
+      "title": "4",
+      "filedAt": "2026-12-29T21:30:23.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-23",
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226058600/xslF345X06/ownership.xml",
+      "accession": "0001493152-26-058600",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
       "ticker": "PDD",
       "form": "144",
       "title": "144",
@@ -3002,6 +3158,18 @@
       "items": null,
       "url": "https://www.sec.gov/Archives/edgar/data/1818874/000203245826000036/xslF345X06/wk-form4_1798506650.xml",
       "accession": "0002032458-26-000036",
+      "stampBasis": "acceptance timestamp"
+    },
+    {
+      "ticker": "WMT",
+      "form": "144",
+      "title": "144",
+      "filedAt": "2026-12-29T21:16:55.000Z",
+      "filingDate": "2026-12-29",
+      "reportDate": null,
+      "items": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml",
+      "accession": "0001950047-26-012705",
       "stampBasis": "acceptance timestamp"
     },
     {
