@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T20:25:48.788Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:14:27.878Z",
   "tickersRequested": 94,
-  "runSeconds": 283,
+  "runSeconds": 282,
   "measured": 94,
   "withBand": 94,
   "priceSources": {
@@ -11,7 +11,7 @@
   "rows": [
     {
       "ticker": "AAPL",
-      "fetchedAt": "2027-01-01T20:21:08.568Z",
+      "fetchedAt": "2027-01-02T02:09:47.657Z",
       "priceSource": "alpaca",
       "last": 336.95,
       "quoteStamp": "2026-12-31T20:59:59.900254606Z",
@@ -35,7 +35,7 @@
     },
     {
       "ticker": "ACHR",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 2.76,
       "quoteStamp": "2026-12-31T20:59:59.311930578Z",
@@ -59,7 +59,7 @@
     },
     {
       "ticker": "ADBE",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 201.46,
       "quoteStamp": "2026-12-31T21:02:59.757106491Z",
@@ -83,7 +83,7 @@
     },
     {
       "ticker": "AMD",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 466.25,
       "quoteStamp": "2026-12-31T20:59:59.88003667Z",
@@ -107,7 +107,7 @@
     },
     {
       "ticker": "AMZN",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 270.13,
       "quoteStamp": "2026-12-31T20:59:59.257248475Z",
@@ -131,7 +131,7 @@
     },
     {
       "ticker": "APLD",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 10.7,
       "quoteStamp": "2026-12-31T20:59:59.933915086Z",
@@ -155,7 +155,7 @@
     },
     {
       "ticker": "APP",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 493.31,
       "quoteStamp": "2026-12-31T20:59:58.590658584Z",
@@ -179,7 +179,7 @@
     },
     {
       "ticker": "ARM",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 171.67,
       "quoteStamp": "2026-12-31T20:59:57.262401685Z",
@@ -203,7 +203,7 @@
     },
     {
       "ticker": "ASST",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 11.97,
       "quoteStamp": "2026-12-31T21:00:00.040833595Z",
@@ -227,7 +227,7 @@
     },
     {
       "ticker": "ASTS",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 24.82,
       "quoteStamp": "2026-12-31T20:59:57.217720437Z",
@@ -251,7 +251,7 @@
     },
     {
       "ticker": "AVGO",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 386.98,
       "quoteStamp": "2026-12-31T20:59:57.003420183Z",
@@ -275,7 +275,7 @@
     },
     {
       "ticker": "BA",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 158.94,
       "quoteStamp": "2026-12-31T20:59:59.891136918Z",
@@ -299,7 +299,7 @@
     },
     {
       "ticker": "BABA",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 82.19,
       "quoteStamp": "2026-12-31T20:59:59.562505702Z",
@@ -323,7 +323,7 @@
     },
     {
       "ticker": "BB",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 14.35,
       "quoteStamp": "2026-12-31T20:59:58.785534128Z",
@@ -347,7 +347,7 @@
     },
     {
       "ticker": "BBAI",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 1.57,
       "quoteStamp": "2026-12-31T20:59:44.775067994Z",
@@ -371,7 +371,7 @@
     },
     {
       "ticker": "BIDU",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 58.02,
       "quoteStamp": "2026-12-31T20:59:59.217696488Z",
@@ -395,7 +395,7 @@
     },
     {
       "ticker": "BYD",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 76.12,
       "quoteStamp": "2026-12-31T20:59:49.523698463Z",
@@ -419,7 +419,7 @@
     },
     {
       "ticker": "CIFR",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 6.2,
       "quoteStamp": "2026-12-31T20:59:59.970116428Z",
@@ -443,7 +443,7 @@
     },
     {
       "ticker": "COIN",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.658Z",
       "priceSource": "alpaca",
       "last": 94.39,
       "quoteStamp": "2026-12-31T20:59:59.775469636Z",
@@ -467,7 +467,7 @@
     },
     {
       "ticker": "CRCL",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.659Z",
       "priceSource": "alpaca",
       "last": 43.97,
       "quoteStamp": "2026-12-31T21:00:03.546897165Z",
@@ -491,7 +491,7 @@
     },
     {
       "ticker": "CRDO",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.659Z",
       "priceSource": "alpaca",
       "last": 87.66,
       "quoteStamp": "2026-12-31T20:59:57.400944983Z",
@@ -515,7 +515,7 @@
     },
     {
       "ticker": "CRWD",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.659Z",
       "priceSource": "alpaca",
       "last": 269.52,
       "quoteStamp": "2026-12-31T20:59:52.396345763Z",
@@ -539,7 +539,7 @@
     },
     {
       "ticker": "CRWV",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 51.62,
       "quoteStamp": "2026-12-31T21:03:55.757042877Z",
@@ -563,7 +563,7 @@
     },
     {
       "ticker": "DDOG",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 200.78,
       "quoteStamp": "2026-12-31T20:59:52.068747879Z",
@@ -587,7 +587,7 @@
     },
     {
       "ticker": "DELL",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 357.63,
       "quoteStamp": "2026-12-31T20:59:56.525557677Z",
@@ -611,7 +611,7 @@
     },
     {
       "ticker": "DKNG",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 17.43,
       "quoteStamp": "2026-12-31T20:59:59.842551345Z",
@@ -635,7 +635,7 @@
     },
     {
       "ticker": "EOSE",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 1.59,
       "quoteStamp": "2026-12-31T20:59:50.691290575Z",
@@ -659,7 +659,7 @@
     },
     {
       "ticker": "FSLR",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 146.96,
       "quoteStamp": "2026-12-31T20:59:24.774196107Z",
@@ -683,7 +683,7 @@
     },
     {
       "ticker": "GME",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 20.87,
       "quoteStamp": "2026-12-31T21:37:38.24455583Z",
@@ -707,7 +707,7 @@
     },
     {
       "ticker": "GOOGL",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 280.79,
       "quoteStamp": "2026-12-31T20:59:59.970029792Z",
@@ -731,7 +731,7 @@
     },
     {
       "ticker": "HIMS",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 11.99,
       "quoteStamp": "2026-12-31T20:59:59.908860068Z",
@@ -755,7 +755,7 @@
     },
     {
       "ticker": "HOOD",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 69.96,
       "quoteStamp": "2026-12-31T20:59:59.918356727Z",
@@ -779,7 +779,7 @@
     },
     {
       "ticker": "HPE",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 48.69,
       "quoteStamp": "2026-12-31T20:59:59.82178478Z",
@@ -803,7 +803,7 @@
     },
     {
       "ticker": "HUT",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 51.87,
       "quoteStamp": "2026-12-31T20:59:59.385571585Z",
@@ -827,7 +827,7 @@
     },
     {
       "ticker": "IBIT",
-      "fetchedAt": "2027-01-01T20:21:08.569Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 27.86,
       "quoteStamp": "2026-12-31T21:02:26.003334295Z",
@@ -851,7 +851,7 @@
     },
     {
       "ticker": "INFQ",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 8.61,
       "quoteStamp": "2026-12-31T20:59:59.908860068Z",
@@ -875,7 +875,7 @@
     },
     {
       "ticker": "INTC",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 55.52,
       "quoteStamp": "2026-12-31T20:59:59.923761242Z",
@@ -899,7 +899,7 @@
     },
     {
       "ticker": "IONQ",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 32.46,
       "quoteStamp": "2026-12-31T20:59:59.750052078Z",
@@ -923,7 +923,7 @@
     },
     {
       "ticker": "IREN",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 12.65,
       "quoteStamp": "2026-12-31T21:00:00.469265464Z",
@@ -947,7 +947,7 @@
     },
     {
       "ticker": "IWM",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 259.69,
       "quoteStamp": "2026-12-31T21:17:13.917687945Z",
@@ -971,7 +971,7 @@
     },
     {
       "ticker": "JPM",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 305.47,
       "quoteStamp": "2026-12-31T20:59:59.56229943Z",
@@ -995,7 +995,7 @@
     },
     {
       "ticker": "LAES",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 2,
       "quoteStamp": "2026-12-31T20:59:54.620668271Z",
@@ -1019,7 +1019,7 @@
     },
     {
       "ticker": "LMT",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 628.66,
       "quoteStamp": "2026-12-31T20:59:52.504491761Z",
@@ -1043,7 +1043,7 @@
     },
     {
       "ticker": "LYFT",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 15.5,
       "quoteStamp": "2026-12-31T20:59:59.784686271Z",
@@ -1067,7 +1067,7 @@
     },
     {
       "ticker": "META",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 703.79,
       "quoteStamp": "2026-12-31T20:59:57.664656846Z",
@@ -1091,7 +1091,7 @@
     },
     {
       "ticker": "MP",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 42.13,
       "quoteStamp": "2026-12-31T20:59:59.977728292Z",
@@ -1115,7 +1115,7 @@
     },
     {
       "ticker": "MRNA",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 255.07,
       "quoteStamp": "2026-12-31T20:59:59.898176248Z",
@@ -1139,7 +1139,7 @@
     },
     {
       "ticker": "MRVL",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 155.44,
       "quoteStamp": "2026-12-31T20:59:55.104070329Z",
@@ -1163,7 +1163,7 @@
     },
     {
       "ticker": "MSFT",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 457.38,
       "quoteStamp": "2026-12-31T20:59:58.873234265Z",
@@ -1187,7 +1187,7 @@
     },
     {
       "ticker": "MSTR",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 64.11,
       "quoteStamp": "2026-12-31T21:04:55.604663193Z",
@@ -1211,7 +1211,7 @@
     },
     {
       "ticker": "MU",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 678,
       "quoteStamp": "2026-12-31T21:56:00.230671195Z",
@@ -1235,7 +1235,7 @@
     },
     {
       "ticker": "NBIS",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 85.74,
       "quoteStamp": "2026-12-31T21:55:39.975985485Z",
@@ -1259,7 +1259,7 @@
     },
     {
       "ticker": "NFLX",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.660Z",
       "priceSource": "alpaca",
       "last": 62.2,
       "quoteStamp": "2026-12-31T21:08:19.661533688Z",
@@ -1283,7 +1283,7 @@
     },
     {
       "ticker": "NKE",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 32.44,
       "quoteStamp": "2026-12-31T20:59:59.992084245Z",
@@ -1307,7 +1307,7 @@
     },
     {
       "ticker": "NNE",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 7.74,
       "quoteStamp": "2026-12-31T20:59:54.108646438Z",
@@ -1331,7 +1331,7 @@
     },
     {
       "ticker": "NOC",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 586.25,
       "quoteStamp": "2026-12-31T20:59:55.117547728Z",
@@ -1355,7 +1355,7 @@
     },
     {
       "ticker": "NOK",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 8.16,
       "quoteStamp": "2026-12-31T20:59:59.2588075Z",
@@ -1379,7 +1379,7 @@
     },
     {
       "ticker": "NOW",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 81.65,
       "quoteStamp": "2026-12-31T20:59:59.450413694Z",
@@ -1403,7 +1403,7 @@
     },
     {
       "ticker": "NVDA",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 135,
       "quoteStamp": "2026-12-31T21:20:31.134276326Z",
@@ -1427,7 +1427,7 @@
     },
     {
       "ticker": "OKLO",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 19.22,
       "quoteStamp": "2026-12-31T20:59:59.997089693Z",
@@ -1451,7 +1451,7 @@
     },
     {
       "ticker": "ONDS",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 4.82,
       "quoteStamp": "2026-12-31T20:59:59.810122422Z",
@@ -1475,7 +1475,7 @@
     },
     {
       "ticker": "OPEN",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 1.14,
       "quoteStamp": "2026-12-31T20:58:40.846150141Z",
@@ -1499,7 +1499,7 @@
     },
     {
       "ticker": "ORCL",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 111.01,
       "quoteStamp": "2026-12-31T20:59:59.732087064Z",
@@ -1523,7 +1523,7 @@
     },
     {
       "ticker": "OSCR",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 24.1,
       "quoteStamp": "2026-12-31T20:59:59.90913928Z",
@@ -1547,7 +1547,7 @@
     },
     {
       "ticker": "PANW",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 514.1,
       "quoteStamp": "2026-12-31T20:59:56.793881659Z",
@@ -1571,7 +1571,7 @@
     },
     {
       "ticker": "PATH",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 9.05,
       "quoteStamp": "2026-12-31T20:59:59.998818794Z",
@@ -1595,7 +1595,7 @@
     },
     {
       "ticker": "PDD",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 86.45,
       "quoteStamp": "2026-12-31T20:59:59.954829796Z",
@@ -1619,7 +1619,7 @@
     },
     {
       "ticker": "PLTR",
-      "fetchedAt": "2027-01-01T20:21:08.570Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 210.5,
       "quoteStamp": "2026-12-31T20:59:56.029896615Z",
@@ -1643,7 +1643,7 @@
     },
     {
       "ticker": "POET",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 3.58,
       "quoteStamp": "2026-12-31T20:59:50.024328168Z",
@@ -1667,7 +1667,7 @@
     },
     {
       "ticker": "QQQ",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 662,
       "quoteStamp": "2026-12-31T21:33:10.371069663Z",
@@ -1691,7 +1691,7 @@
     },
     {
       "ticker": "QUBT",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 5.17,
       "quoteStamp": "2026-12-31T20:59:59.516947552Z",
@@ -1715,7 +1715,7 @@
     },
     {
       "ticker": "RBLX",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 78.69,
       "quoteStamp": "2026-12-31T20:59:59.007132488Z",
@@ -1739,7 +1739,7 @@
     },
     {
       "ticker": "RDDT",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 104.88,
       "quoteStamp": "2026-12-31T20:59:56.202334058Z",
@@ -1763,7 +1763,7 @@
     },
     {
       "ticker": "RGTI",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 9.89,
       "quoteStamp": "2026-12-31T20:59:59.908726116Z",
@@ -1787,7 +1787,7 @@
     },
     {
       "ticker": "RKT",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 14.38,
       "quoteStamp": "2026-12-31T20:59:59.811980437Z",
@@ -1811,7 +1811,7 @@
     },
     {
       "ticker": "SHOP",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 172.1,
       "quoteStamp": "2026-12-31T20:59:57.409134252Z",
@@ -1835,7 +1835,7 @@
     },
     {
       "ticker": "SMCI",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 25.64,
       "quoteStamp": "2026-12-31T20:59:59.802809237Z",
@@ -1859,7 +1859,7 @@
     },
     {
       "ticker": "SMR",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 2.86,
       "quoteStamp": "2026-12-31T20:59:59.77644503Z",
@@ -1883,7 +1883,7 @@
     },
     {
       "ticker": "SNAP",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 5.65,
       "quoteStamp": "2026-12-31T20:59:56.540147856Z",
@@ -1907,7 +1907,7 @@
     },
     {
       "ticker": "SNDK",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 83.71,
       "quoteStamp": "2026-12-31T21:39:51.670099951Z",
@@ -1931,7 +1931,7 @@
     },
     {
       "ticker": "SNOW",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.661Z",
       "priceSource": "alpaca",
       "last": 312.76,
       "quoteStamp": "2026-12-31T20:59:49.725466483Z",
@@ -1955,7 +1955,7 @@
     },
     {
       "ticker": "SOFI",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 12.65,
       "quoteStamp": "2026-12-31T20:59:56.040327813Z",
@@ -1979,7 +1979,7 @@
     },
     {
       "ticker": "SPCX",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 152.27,
       "quoteStamp": "2026-12-31T20:59:59.953601607Z",
@@ -2003,7 +2003,7 @@
     },
     {
       "ticker": "SPY",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 722.28,
       "quoteStamp": "2026-12-31T21:24:43.231470803Z",
@@ -2027,7 +2027,7 @@
     },
     {
       "ticker": "TEM",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 64.14,
       "quoteStamp": "2026-12-31T20:59:57.80205996Z",
@@ -2051,7 +2051,7 @@
     },
     {
       "ticker": "TSLA",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 390.93,
       "quoteStamp": "2026-12-31T21:27:53.246711689Z",
@@ -2075,7 +2075,7 @@
     },
     {
       "ticker": "U",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 52.75,
       "quoteStamp": "2026-12-31T20:59:59.516480373Z",
@@ -2099,7 +2099,7 @@
     },
     {
       "ticker": "UBER",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 58.36,
       "quoteStamp": "2026-12-31T20:59:59.911564774Z",
@@ -2123,7 +2123,7 @@
     },
     {
       "ticker": "UNH",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 349.99,
       "quoteStamp": "2026-12-31T20:59:59.562219378Z",
@@ -2147,7 +2147,7 @@
     },
     {
       "ticker": "UPS",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 114.04,
       "quoteStamp": "2026-12-31T20:59:54.452044959Z",
@@ -2171,7 +2171,7 @@
     },
     {
       "ticker": "V",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 434.33,
       "quoteStamp": "2026-12-31T20:59:57.443041512Z",
@@ -2195,7 +2195,7 @@
     },
     {
       "ticker": "VST",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 138.69,
       "quoteStamp": "2026-12-31T20:59:53.424646385Z",
@@ -2219,7 +2219,7 @@
     },
     {
       "ticker": "WMT",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 123.2,
       "quoteStamp": "2026-12-31T20:59:59.900521772Z",
@@ -2243,7 +2243,7 @@
     },
     {
       "ticker": "XYZ",
-      "fetchedAt": "2027-01-01T20:21:08.571Z",
+      "fetchedAt": "2027-01-02T02:09:47.662Z",
       "priceSource": "alpaca",
       "last": 71.71,
       "quoteStamp": "2026-12-31T20:59:55.323738313Z",

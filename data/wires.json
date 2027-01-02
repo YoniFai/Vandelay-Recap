@@ -1,9 +1,30 @@
 {
-  "generatedAt": "2027-01-01T20:26:10.700Z",
+  "generatedAt": "2027-01-02T02:14:47.667Z",
   "hoursBack": 48,
   "tickersRequested": 94,
-  "count": 40,
+  "count": 20,
   "rows": [
+    {
+      "source": "PR Newswire",
+      "title": "Ecer.com Advances E-E-A-T Strategies Following Google's December Core Update",
+      "publishedAt": "Sat, 2 Jan 2027 01:30:00 +0000",
+      "url": "https://www.prnewswire.com/news-releases/ecercom-advances-e-e-a-t-strategies-following-googles-december-core-update-302977236.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "PR Newswire",
+      "title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+      "publishedAt": "Sat, 2 Jan 2027 00:00:00 +0000",
+      "url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+      "tickersMentioned": []
+    },
+    {
+      "source": "PR Newswire",
+      "title": "STATEMENT FROM BRENDAN DASSEY'S ATTORNEYS FROM AND JUSTICE FOR ALL",
+      "publishedAt": "Fri, 1 Jan 2027 20:51:00 +0000",
+      "url": "https://www.prnewswire.com/news-releases/statement-from-brendan-dasseys-attorneys-from-and-justice-for-all-302977253.html",
+      "tickersMentioned": []
+    },
     {
       "source": "PR Newswire",
       "title": "RxWellness Spine &amp; Health Begins National Expansion With Acquisition of Olympia Chiropractic &amp; Physical Therapy, Adding Four Chicago Clinics",
@@ -127,169 +148,6 @@
       "title": "Regal Serves Up Blockbuster Bites with a $5 Popcorn Day Combo on January 19",
       "publishedAt": "Fri, 1 Jan 2027 14:00:00 +0000",
       "url": "https://www.prnewswire.com/news-releases/regal-serves-up-blockbuster-bites-with-a-5-popcorn-day-combo-on-january-19-302977175.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "PR Newswire",
-      "title": "MasterClass Launches Build a Superhuman Memory, Taught by 2 Leading Neuroscientists and a 6-Time USA Memory Champion",
-      "publishedAt": "Fri, 1 Jan 2027 14:00:00 +0000",
-      "url": "https://www.prnewswire.com/news-releases/masterclass-launches-build-a-superhuman-memory-taught-by-2-leading-neuroscientists-and-a-6-time-usa-memory-champion-302974131.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "PR Newswire",
-      "title": "NVDA 8-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
-      "publishedAt": "Fri, 1 Jan 2027 14:00:00 +0000",
-      "url": "https://www.prnewswire.com/news-releases/nvda-8-day-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976726.html",
-      "tickersMentioned": [
-        "NVDA"
-      ]
-    },
-    {
-      "source": "PR Newswire",
-      "title": "New Year, New Goals: Planet Fitness Helps Everyone Prioritize Fitness in 2027",
-      "publishedAt": "Fri, 1 Jan 2027 13:30:00 +0000",
-      "url": "https://www.prnewswire.com/news-releases/new-year-new-goals-planet-fitness-helps-everyone-prioritize-fitness-in-2027-302976710.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Opendoor Launches Rails, the AI infrastructure for title for enterprises and developers",
-      "publishedAt": "Fri, 01 Jan 2027 18:00 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429019/0/en/opendoor-launches-rails-the-ai-infrastructure-for-title-for-enterprises-and-developers.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Michelin: Information concerning a cybersecurity incident",
-      "publishedAt": "Fri, 01 Jan 2027 14:15 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Michelin: Information relative à un incident de cybersécurité",
-      "publishedAt": "Fri, 01 Jan 2027 14:15 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/fr/michelin-information-relative-%C3%A0-un-incident-de-cybers%C3%A9curit%C3%A9.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4",
-      "publishedAt": "Fri, 01 Jan 2027 14:00 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Aberdeen Announces Management Change",
-      "publishedAt": "Fri, 01 Jan 2027 12:30 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428999/0/en/aberdeen-announces-management-change.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Future Mineral Announces Management Change",
-      "publishedAt": "Fri, 01 Jan 2027 12:30 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429000/0/en/future-mineral-announces-management-change.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
-      "publishedAt": "Fri, 01 Jan 2027 04:30 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Li Auto Inc. December 2026 Delivery Update",
-      "publishedAt": "Fri, 01 Jan 2027 02:10 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "XPENG Announces Vehicle Delivery Results for December and Full Year 2026",
-      "publishedAt": "Fri, 01 Jan 2027 02:07 GMT",
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Total Metals gibt den Abschluss der dritten und letzten Tranche einer Privatplatzierung bekannt",
-      "publishedAt": "Thu, 31 Dec 2026 23:53 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428959/0/de/total-metals-gibt-den-abschluss-der-dritten-und-letzten-tranche-einer-privatplatzierung-bekannt.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Gran Tierra Energy Inc. Announces Appointment of New Director",
-      "publishedAt": "Thu, 31 Dec 2026 22:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
-      "publishedAt": "Thu, 31 Dec 2026 21:45 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428951/0/en/arbor-realty-trust-receives-nyse-continued-listing-standards-notice.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Seer, Inc. Announces Final Results of Modified Dutch Auction Tender Offer",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428944/0/en/seer-inc-announces-final-results-of-modified-dutch-auction-tender-offer.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Pool Corporation Completes Team Horner Acquisition",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428945/10055/en/pool-corporation-completes-team-horner-acquisition.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "Global Crossing Airlines Announces Annual Meeting Results",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428946/0/en/global-crossing-airlines-announces-annual-meeting-results.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "America's Car-Mart Announces Intention to Complete Delisting of Common Stock from Nasdaq",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428947/9718/en/america-s-car-mart-announces-intention-to-complete-delisting-of-common-stock-from-nasdaq.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428948/0/en/eurodry-ltd-announces-publication-of-2025-environmental-social-and-governance-esg-report.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "SunScout Provides Response to Unusual Market Action",
-      "publishedAt": "Thu, 31 Dec 2026 21:05 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428949/0/en/sunscout-provides-response-to-unusual-market-action.html",
-      "tickersMentioned": []
-    },
-    {
-      "source": "GlobeNewswire",
-      "title": "IPG Photonics Completes Acquisition of Lumibird Medical, Creating a Scaled IPG Medical Business",
-      "publishedAt": "Thu, 31 Dec 2026 21:00 GMT",
-      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428940/0/en/ipg-photonics-completes-acquisition-of-lumibird-medical-creating-a-scaled-ipg-medical-business.html",
       "tickersMentioned": []
     }
   ]
